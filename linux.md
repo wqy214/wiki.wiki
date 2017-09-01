@@ -1,9 +1,11 @@
 # 快捷键
-* 用户权限
+* 用户权限  
   sudo passwd root 创建root密码  
   su- 切换到root用户  
+  
 * 软件安装  
-  apt-get install openssh-server 安装ssh服务  
+  apt-get install openssh-server 安装ssh服务 
+   
 * 实用命令  
   ufw disable 关闭防火墙   
   netstat -nat | grep 8080 查看端口  
