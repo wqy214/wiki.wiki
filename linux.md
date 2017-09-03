@@ -5,11 +5,37 @@
   
 * 软件安装  
   apt-get install openssh-server 安装ssh服务 
+> 安装mysql  
+1. apt-get install mysql-server  
+2. apt-get install mysql-client  
+3. apt-get install libmysqlclient-dev
+4. vi /etc/mysql/mysql.conf.d/mysqld.cnf  编辑mysql配置文件
+> mysql 使用  
+netstat -tap | grep mysql  查看mysql是否运行  
+mysql -u root -p  登录  
+show databases;   显示数据库  
+use database name;  使用数据库
+show tables;  显示表
+creat database name; 创建数据库
+source /home/xx.sql;  跑脚本
+exit;  退出  
+
+service mysql start/stop  
+
+
    
 * 实用命令  
-  ufw disable                关闭防火墙   
+> 防火墙  
+  ufw disable/enable               关闭/打开防火墙   
+  ufw status  查看状态  
+  ufw allow 8080   允许端口  
+  ufw delete allow  8080 删除允许  
+  deny proto tcp from 192.168.0.1 to 192.168.10.103 port  22 允许ip段  
   netstat -nat | grep 8080   查看端口使用情况    
   mount     挂载    
   umount    卸载  
   fdisk -l     查看分区情况  
   df -h        查看分区使用情况  
+* VI编辑器  
+  shift + g 跳到最后  
+  gg  跳到首行
