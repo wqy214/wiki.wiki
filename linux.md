@@ -19,7 +19,6 @@ show tables;  显示表
 creat database name; 创建数据库
 source /home/xx.sql;  跑脚本
 exit;  退出  
-
 service mysql start/stop  
 
 
@@ -39,3 +38,10 @@ service mysql start/stop
 * VI编辑器  
   shift + g 跳到最后  
   gg  跳到首行
+* FTP命令  
+> windows  
+  ftp  192.168.153.130   
+  cd /home/xx   (linux)    
+  lcd /d:/xx  
+  pwd  显示所在目录  
+  !dir  查看文件夹内容   
