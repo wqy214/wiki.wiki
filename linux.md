@@ -5,6 +5,9 @@
   
 * 软件安装  
   apt-get install openssh-server 安装ssh服务 
+* *.tar.gz  tar -zxf ..  
+* *.tar.xz  xz -d ..,tar -xvf ..  
+   
 > 安装mysql  
 1. apt-get install mysql-server  
 2. apt-get install mysql-client  
