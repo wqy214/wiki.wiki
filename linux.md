@@ -14,15 +14,15 @@
 3. apt-get install libmysqlclient-dev
 4. vi /etc/mysql/mysql.conf.d/mysqld.cnf  编辑mysql配置文件
 > mysql 使用  
-netstat -tap | grep mysql  查看mysql是否运行  
-mysql -u root -p  登录  
-show databases;   显示数据库  
-use database name;  使用数据库
-show tables;  显示表
-creat database name; 创建数据库
-source /home/xx.sql;  跑脚本
-exit;  退出  
-service mysql start/stop  
+  netstat -tap | grep mysql  查看mysql是否运行  
+  mysql -u root -p  登录  
+  show databases;   显示数据库  
+  use database name;  使用数据库  
+  show tables;  显示表  
+  creat database name; 创建数据库  
+  source /home/xx.sql;  跑脚本  
+  exit;  退出  
+  service mysql start/stop  
 
 
    
@@ -39,6 +39,7 @@ service mysql start/stop
   fdisk -l     查看分区情况  
   df -h        查看分区使用情况  
 * VI编辑器  
+  x  删除  
   shift + g 跳到最后  
   gg  跳到首行
 * FTP命令  
