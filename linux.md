@@ -1,19 +1,24 @@
-# 快捷键
+* 常用快捷键  
+  mount     挂载    
+  umount    卸载  
+  fdisk -l     查看分区情况  
+  df -h        查看分区使用情况  
 * 用户权限  
   sudo passwd root     创建root密码  
   su-                  切换到root用户  
   
 * 软件安装  
   apt-get install openssh-server 安装ssh服务 
-* *.tar.gz  tar -zxf ..  
-* *.tar.xz  xz -d ..,tar -xvf ..  
+
+*  .tar.gz安装  tar -zxf ..  
+*  .tar.xz安装  xz -d ..,tar -xvf ..  
    
-> 安装mysql  
+* 安装mysql  
 1. apt-get install mysql-server  
 2. apt-get install mysql-client  
 3. apt-get install libmysqlclient-dev
 4. vi /etc/mysql/mysql.conf.d/mysqld.cnf  编辑mysql配置文件
-> mysql 使用    
+* mysql 使用    
   netstat -tap | grep mysql  查看mysql是否运行  
   mysql -u root -p  登录  
   show databases;   显示数据库  
@@ -26,22 +31,25 @@
 
 
    
-* 实用命令  
-> 防火墙  
+ 
+* 防火墙  
   ufw disable/enable               关闭/打开防火墙   
   ufw status  查看状态  
   ufw allow 8080   允许端口  
   ufw delete allow  8080 删除允许  
   deny proto tcp from 192.168.0.1 to 192.168.10.103 port  22 允许ip段  
   netstat -nat | grep 8080   查看端口使用情况    
-  mount     挂载    
-  umount    卸载  
-  fdisk -l     查看分区情况  
-  df -h        查看分区使用情况  
+
 * VI编辑器  
-  x  删除  
+  esc ：q! 退出不保存  
+  esc ： wq 保存退出
+  insert  光标前插入  
+  a  光标后插入  
+  x  删除光标前一个字符  
   shift + g 跳到最后  
   gg  跳到首行
+  /字符串   查找  
+  n  查找下一个  
 * FTP命令  
 > windows  
   ftp  192.168.153.130   
