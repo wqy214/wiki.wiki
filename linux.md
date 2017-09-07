@@ -13,7 +13,7 @@
 2. apt-get install mysql-client  
 3. apt-get install libmysqlclient-dev
 4. vi /etc/mysql/mysql.conf.d/mysqld.cnf  编辑mysql配置文件
-> mysql 使用  
+> mysql 使用    
   netstat -tap | grep mysql  查看mysql是否运行  
   mysql -u root -p  登录  
   show databases;   显示数据库  
