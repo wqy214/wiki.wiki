@@ -3,6 +3,7 @@
   umount    卸载  
   fdisk -l     查看分区情况  
   df -h        查看分区使用情况  
+  netstat -nat | grep 8080   查看端口使用情况    
 * 用户权限  
   sudo passwd root     创建root密码  
   su-                  切换到root用户  
@@ -38,7 +39,9 @@
   ufw allow 8080   允许端口  
   ufw delete allow  8080 删除允许  
   deny proto tcp from 192.168.0.1 to 192.168.10.103 port  22 允许ip段  
-  netstat -nat | grep 8080   查看端口使用情况    
+  sudo ufw allow from 192.168.254.254 允许某特定 IP  
+  sudo ufw delete allow from 192.168.254.254 删除上面的规则    
+  
 
 * VI编辑器  
   esc ：q! 退出不保存  
