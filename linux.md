@@ -50,8 +50,8 @@
   gg  跳到首行
   /字符串   查找  
   n  查找下一个  
-* FTP命令  
-* windows  
+
+* FTP  
   ftp  192.168.153.130   
   cd /home/xx   (linux)    
   lcd /d:/xx  
