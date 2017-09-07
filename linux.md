@@ -51,9 +51,11 @@
   /字符串   查找  
   n  查找下一个  
 * FTP命令  
-> windows  
+* windows  
   ftp  192.168.153.130   
   cd /home/xx   (linux)    
   lcd /d:/xx  
   pwd  显示所在目录  
   !dir  查看文件夹内容   
+  get xx  
+  put xx  
