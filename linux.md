@@ -16,9 +16,12 @@
    
 * 安装mysql  
 1. apt-get install mysql-server  
-2. apt-get install mysql-client  
-3. apt-get install libmysqlclient-dev
-4. vi /etc/mysql/mysql.conf.d/mysqld.cnf  编辑mysql配置文件
+2. apt-get install mysql-client    
+3. apt-get install libmysqlclient-dev  
+4. vi /etc/mysql/mysql.conf.d/mysqld.cnf  编辑mysql配置文件  
+5. mysql>use mysql;  
+6. mysql>update user set host = '%' where user = 'root';  
+7.  FLUSH PRIVILEGES;  
 * mysql 使用    
   netstat -tap | grep mysql  查看mysql是否运行  
   mysql -u root -p  登录  
