@@ -65,3 +65,34 @@
   !dir  查看文件夹内容   
   get xx  
   put xx  
+* Tomcat  
+>  创建start.sh   
+  #!/bin/sh  
+  if [ -f $HOME/.bash_profile ];then  
+   . $HOME/.bash_profile >/dev/null  
+  else  
+  . $HOME/.profile >/dev/null  
+  fi  
+
+  echo "------------------------------------------------------------"  
+  export PORTAL_HOME=$PWD  
+  echo   PORTAL_HOME=$PORTAL_HOME  
+  export JAVA_HOME=$PWD/jdk1.8.0_111  
+  export JRE_HOME=$PWD/jdk1.8.0_111  
+  export JAVA_BINDIR=$PWD/jdk1.8.0_111  
+  export JAVA_ROOT=$PWD/jdk1.8.0_111  
+  ./tomcat8.0.38/bin/startup.sh  
+  echo "Tomcat has been started ......"  
+  echo "------------------------------------------------------------"  
+
+> stop.sh  
+  echo "------------------------------------------------------------"  
+  echo "Tomcat will be stopped ......"  
+  echo "Please wait a moment........."  
+  ps -ef | grep tomcat |awk '{print $2}' |while read pid  
+	  do  
+                kill -9  $pid  
+        done  
+  echo "Tomcat has been stopped ......"  
+  echo "------------------------------------------------------------"  
+ 
