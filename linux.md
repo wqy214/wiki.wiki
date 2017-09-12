@@ -73,7 +73,6 @@
   else  
   . $HOME/.profile >/dev/null  
   fi  
-
   echo "------------------------------------------------------------"  
   export PORTAL_HOME=$PWD  
   echo   PORTAL_HOME=$PORTAL_HOME  
