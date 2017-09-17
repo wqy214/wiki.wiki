@@ -45,6 +45,10 @@
   sudo ufw allow from 192.168.254.254 允许某特定 IP  
   sudo ufw delete allow from 192.168.254.254 删除上面的规则    
   
+* 进程  
+  netstat -antup  查看所有进程  
+  kill pid  杀死进程  
+  kill -9 pid  绝杀  
 
 * VI编辑器  
   esc ：q! 退出不保存  
