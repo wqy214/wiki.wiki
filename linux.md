@@ -33,7 +33,12 @@
   exit;  退出  
   service mysql start/stop  
 
-
+* rabbitMQ
+ 下载镜像:
+ docker pull rabbitmq:management
+ 创建容器使用如下命令：
+ docker run -d --name rabbitmq -p 5671:5671 -p 5672:5672 -p 4369:4369 -p 25672:25672 -p 15671:15671 -p 15672:15672 
+rabbitmq:management
    
  
 * 防火墙  
